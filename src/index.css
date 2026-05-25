@@ -1,0 +1,70 @@
+*,*::after,*::before{
+ box-sizing: border-box;
+}
+
+*{
+ margin: 0;
+ padding: 0;
+}
+
+body{
+ width: 100vw;
+ min-height: 100vh;
+ height: fit-content;
+ background-color: rgb(31, 28, 40);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+ul,ol{
+ list-style-type: none;
+} 
+
+a{
+ text-decoration: none;
+}
+
+.app-container{
+  height: 300px;
+  width: 350px;
+  background-color: rgb(71, 58, 71);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-container p{
+  color: white;
+  font-size: 80px;
+  background-color: rgb(86, 77, 86);
+  padding: 10px;
+}
+
+.app-container .ss-container{
+  display: flex;
+  gap: 40px;
+  margin: 20px;
+}
+
+.app-container button{
+  padding: 10px 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.app-container button:active{
+  transform: scale(0.95);
+}
+
+.app-container .reset-button{
+  background-color: rgb(145, 52, 52);
+  color: rgb(236, 223, 223);
+}
+
+.app-container .start-button{
+  background-color: rgb(111, 111, 190);
+}
